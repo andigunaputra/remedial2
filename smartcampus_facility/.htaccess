@@ -1,0 +1,10 @@
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Route API
+RewriteRule ^api/laporan/([0-9]+)$ api/laporan.php [L,QSA]
+RewriteRule ^api/laporan$ api/laporan.php [L,QSA]
+
+# Route utama
+RewriteRule ^$ index.php [L,QSA]
